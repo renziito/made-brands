@@ -552,7 +552,7 @@ Yii::app()->clientScript->registerCss(
 .catalog-product__brand {
 	margin: 0 0 7px;
 	color: #39216e;
-	font-size: 10px;
+	font-size: 12px;
 	font-weight: 800;
 	letter-spacing: .06em;
 	line-height: 1.3;
